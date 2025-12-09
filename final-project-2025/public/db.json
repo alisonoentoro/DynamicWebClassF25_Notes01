@@ -1,0 +1,152 @@
+[
+  {
+    "id": "objet-001-barely",
+    "name": "Objet Liquid Lip Tint 001 BARELY",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Barely",
+    "hexColor": "#E8C7C4",
+    "images": [
+      "/images/001_Barely_Product_Image.webp",
+      "/images/001_Barely_Shade.webp"
+    ],
+    "price": 18,
+    "description": "A soft apricot beige that brings a delicate, sunlit warmth to the lips. Barely creates a natural, effortless glow that feels clean, light, and quietly expressive."
+  },
+  {
+    "id": "objet-002-sequence",
+    "name": "Objet Liquid Lip Tint 002 SEQUENCE",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Sequence",
+    "hexColor": "#D59884",
+    "images": [
+      "/images/002_Sequence_Product_Image.webp",
+      "/images/002_Sequence_Shade.webp"
+    ],
+    "price": 18,
+    "description": "A universally flattering nude pink with a balanced, minimal tone. Sequence enhances the lips with a smooth, soft-focus finish that feels calm and refined."
+  },
+  {
+    "id": "objet-003-stranger",
+    "name": "Objet Liquid Lip Tint 003 STRANGER",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Stranger",
+    "hexColor": "#C77366",
+    "images": [
+      "/images/003_Stranger_Product_Image.webp",
+      "/images/003_Stranger_Shade.webp"
+    ],
+    "price": 18,
+    "description": "A marsala rose shade with moody elegance. Stranger adds quiet depth with a blurred, atmospheric finish that feels both bold and understated."
+  },
+  {
+    "id": "objet-009-perception",
+    "name": "Objet Liquid Lip Tint 009 PERCEPTION",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Perception",
+    "hexColor": "#E17C70",
+    "images": [
+      "/images/009_Perception_Product_Image.webp",
+      "/images/009_Perception_Shade.webp"
+    ],
+    "price": 20,
+    "description": "A deep mauve-burgundy with dramatic depth. Perception brings intensity while keeping a soft, diffused matte that feels artistic and expressive."
+  },
+  {
+    "id": "objet-012-symbol",
+    "name": "Objet Liquid Lip Tint 012 SYMBOL",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Symbol",
+    "hexColor": "#DA8981",
+    "images": [
+      "/images/012_Symbol_Product_Image.webp",
+      "/images/012_Symbol_Shade.webp"
+    ],
+    "price": 20,
+    "description": "A romantic cool-toned rose that feels timeless and sculpted. Symbol glides on with refined softness, adding an elegant, polished touch to any look."
+  },
+  {
+    "id": "objet-017-softie",
+    "name": "Objet Liquid Lip Tint 017 SOFTIE",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Softie",
+    "hexColor": "#B55C54",
+    "images": [
+      "/images/017_Softie_Product_Image.webp",
+      "/images/017_Softie_Shade.webp"
+    ],
+    "price": 18,
+    "description": "A cotton candy pink hue that adds a playful, sugary twist. Softie brings sweetness and charm with a gentle, airy blur on the lips."
+  },
+  {
+    "id": "objet-018-knockout",
+    "name": "Objet Liquid Lip Tint 018 KNOCKOUT",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Knockout",
+    "hexColor": "#BF7D6C",
+    "images": [
+      "/images/018_Knockout_Product_Image.webp",
+      "/images/018_Knockout_Shade.webp"
+    ],
+    "price": 23,
+    "description": "A striking magenta shade designed to steal the spotlight. Knockout adds vivid color with a smooth, diffused matte that feels bold yet wearable."
+  },
+  {
+    "id": "objet-020-pleasure",
+    "name": "Objet Liquid Lip Tint 020 PLEASURE",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Pleasure",
+    "hexColor": "#B15E50",
+    "images": [
+      "/images/020_Pleasure_Product_Image.webp",
+      "/images/020_Pleasure_Shade.webp"
+    ],
+    "price": 23,
+    "description": "A deep pink-red with coral undertones that brings vibrancy and warmth. Pleasure delivers a lively, full-bodied color with a buttery-soft blur."
+  },
+  {
+    "id": "objet-023-dawn-rose",
+    "name": "Objet Liquid Lip Tint 023 DAWN ROSE",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Dawn Rose",
+    "hexColor": "#F1A3A0",
+    "images": [
+      "/images/023_Dawn_Rose_Product_Image.webp",
+      "/images/023_DawnRose_Shade.webp"
+    ],
+    "price": 20,
+    "description": "A romantic rose shade with a soft, muted base. Dawn Rose brightens the face gently, offering a fresh, effortless flush of color."
+  },
+  {
+    "id": "objet-024-gypsy-rose",
+    "name": "Objet Liquid Lip Tint 024 GYPSY ROSE",
+    "brand": "Muzigae Mansion",
+    "category": "lipstick",
+    "collection": "Objet Liquid",
+    "shade": "Gypsy Rose",
+    "hexColor": "#C97A85",
+    "images": [
+      "/images/024_Gypsy_Rose_Product_Image.webp",
+      "/images/024_GypsyRose_Shade.webp"
+    ],
+    "price": 20,
+    "description": "A cool rose-pink shade with airy, springlike freshness. Gypsy Rose brings a soft, elegant blush of color with a clean matte haze."
+  }
+]
